@@ -1,0 +1,92 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\aliss\\Desktop\\Docentes\\Prof.Arci\\Practica_03\\Ejercicio_03\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{D2EDD2AD-84E2-4A86-9152-4E80C7FA4156}|Ejercicio_03\\Ejercicio_03.csproj|c:\\users\\aliss\\desktop\\docentes\\prof.arci\\practica_03\\ejercicio_03\\ejercicio_03\\categoryusearray.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D2EDD2AD-84E2-4A86-9152-4E80C7FA4156}|Ejercicio_03\\Ejercicio_03.csproj|solutionrelative:ejercicio_03\\categoryusearray.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D2EDD2AD-84E2-4A86-9152-4E80C7FA4156}|Ejercicio_03\\Ejercicio_03.csproj|c:\\users\\aliss\\desktop\\docentes\\prof.arci\\practica_03\\ejercicio_03\\ejercicio_03\\categoryusearray.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{D2EDD2AD-84E2-4A86-9152-4E80C7FA4156}|Ejercicio_03\\Ejercicio_03.csproj|solutionrelative:ejercicio_03\\categoryusearray.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D2EDD2AD-84E2-4A86-9152-4E80C7FA4156}|Ejercicio_03\\Ejercicio_03.csproj|c:\\users\\aliss\\desktop\\docentes\\prof.arci\\practica_03\\ejercicio_03\\ejercicio_03\\array.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D2EDD2AD-84E2-4A86-9152-4E80C7FA4156}|Ejercicio_03\\Ejercicio_03.csproj|solutionrelative:ejercicio_03\\array.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D2EDD2AD-84E2-4A86-9152-4E80C7FA4156}|Ejercicio_03\\Ejercicio_03.csproj|c:\\users\\aliss\\desktop\\docentes\\prof.arci\\practica_03\\ejercicio_03\\ejercicio_03\\array.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{D2EDD2AD-84E2-4A86-9152-4E80C7FA4156}|Ejercicio_03\\Ejercicio_03.csproj|solutionrelative:ejercicio_03\\array.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{cce594b6-0c39-4442-ba28-10c64ac7e89f}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "CategoryUseArray.aspx.cs",
+              "DocumentMoniker": "C:\\Users\\aliss\\Desktop\\Docentes\\Prof.Arci\\Practica_03\\Ejercicio_03\\Ejercicio_03\\CategoryUseArray.aspx.cs",
+              "RelativeDocumentMoniker": "Ejercicio_03\\CategoryUseArray.aspx.cs",
+              "ToolTip": "C:\\Users\\aliss\\Desktop\\Docentes\\Prof.Arci\\Practica_03\\Ejercicio_03\\Ejercicio_03\\CategoryUseArray.aspx.cs",
+              "RelativeToolTip": "Ejercicio_03\\CategoryUseArray.aspx.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-19T20:44:16.148Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "CategoryUseArray.aspx",
+              "DocumentMoniker": "C:\\Users\\aliss\\Desktop\\Docentes\\Prof.Arci\\Practica_03\\Ejercicio_03\\Ejercicio_03\\CategoryUseArray.aspx",
+              "RelativeDocumentMoniker": "Ejercicio_03\\CategoryUseArray.aspx",
+              "ToolTip": "C:\\Users\\aliss\\Desktop\\Docentes\\Prof.Arci\\Practica_03\\Ejercicio_03\\Ejercicio_03\\CategoryUseArray.aspx",
+              "RelativeToolTip": "Ejercicio_03\\CategoryUseArray.aspx",
+              "LogicalView": "7651a702-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2026-03-19T20:43:25.904Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Array.aspx.cs",
+              "DocumentMoniker": "C:\\Users\\aliss\\Desktop\\Docentes\\Prof.Arci\\Practica_03\\Ejercicio_03\\Ejercicio_03\\Array.aspx.cs",
+              "RelativeDocumentMoniker": "Ejercicio_03\\Array.aspx.cs",
+              "ToolTip": "C:\\Users\\aliss\\Desktop\\Docentes\\Prof.Arci\\Practica_03\\Ejercicio_03\\Ejercicio_03\\Array.aspx.cs",
+              "RelativeToolTip": "Ejercicio_03\\Array.aspx.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB4AAAAvAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-19T20:41:25.33Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Array.aspx",
+              "DocumentMoniker": "C:\\Users\\aliss\\Desktop\\Docentes\\Prof.Arci\\Practica_03\\Ejercicio_03\\Ejercicio_03\\Array.aspx",
+              "RelativeDocumentMoniker": "Ejercicio_03\\Array.aspx",
+              "ToolTip": "C:\\Users\\aliss\\Desktop\\Docentes\\Prof.Arci\\Practica_03\\Ejercicio_03\\Ejercicio_03\\Array.aspx",
+              "RelativeToolTip": "Ejercicio_03\\Array.aspx",
+              "LogicalView": "7651a702-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2026-03-19T20:39:54.038Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
